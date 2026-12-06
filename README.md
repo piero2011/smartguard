@@ -220,7 +220,7 @@ See [.env.example](.env.example) (commented). The most important settings:
 
 | Variable | Default | What it does |
 |---|---|---|
-| `AUDIT_MODE` | `true` | Only logs `WOULD_*`; change it live with `smartguard audit off` |
+| `AUDIT_MODE` | `true` | Only logs `WOULD_*`; change it live with `smartguard audit off` or the panel. The last change is saved in `/var/lib/smartguard/mode.json`, which wins over this value on restart |
 | `ADMIN_ALLOWLIST` / `SERVICE_ALLOWLIST` / `TRUSTED_NETWORKS` | empty | IPs/CIDRs that are never banned (and exempt from the Nginx limits after `nginx-sync`) |
 | `SCORE_OBSERVE/RATE_LIMIT/RESTRICT/BLOCK` | 20/40/60/80 | Response levels |
 | `STRONG_EVIDENCE_MIN` | 40 | High-confidence evidence needed to ban a whole IP (NAT) |

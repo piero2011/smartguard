@@ -220,7 +220,7 @@ Ver [.env.example](.env.example) (comentado). Lo más importante:
 
 | Variable | Por defecto | Qué hace |
 |---|---|---|
-| `AUDIT_MODE` | `true` | Solo registra `WOULD_*`; cambiar en caliente con `smartguard audit off` |
+| `AUDIT_MODE` | `true` | Solo registra `WOULD_*`; cambiar en caliente con `smartguard audit off` o el panel. El último cambio se guarda en `/var/lib/smartguard/mode.json`, que manda sobre este valor al reiniciar |
 | `ADMIN_ALLOWLIST` / `SERVICE_ALLOWLIST` / `TRUSTED_NETWORKS` | vacío | IPs/CIDR que nunca se banean (y exentas de límites Nginx tras `nginx-sync`) |
 | `SCORE_OBSERVE/RATE_LIMIT/RESTRICT/BLOCK` | 20/40/60/80 | Niveles de respuesta |
 | `STRONG_EVIDENCE_MIN` | 40 | Evidencia de alta confianza necesaria para banear una IP entera (NAT) |
